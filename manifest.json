@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Rectangle Text Capture (MVP)",
+  "version": "0.4",
+  "description": "Draw a rectangle on any page to capture visible text within it and browse/search saved captures.",
+  "permissions": [
+    "scripting",
+    "activeTab",
+    "storage"
+  ],
+  "action": {
+    "default_title": "Draw & capture text",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ]
+}
